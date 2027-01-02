@@ -36,8 +36,8 @@
   <path class="accent-fill" d="M301 20C305 25 310 28 307 34C306 38 299 40 295 36C291 32 295 28 297 25C297 29 298 31 300 31C303 30 302 24 301 20Z" filter="url(#glow)"/>
   <text class="number" x="300" y="93" fill="#f0f6fc">0</text>
   <text class="label" x="300" y="148" font-weight="700">Current Streak</text>
-  <text class="dates" x="300" y="179">1 января 2027</text>
-<text class="dates" x="300" y="197">— 1 января 2027</text>
+  <text class="dates" x="300" y="179">2 января 2027</text>
+<text class="dates" x="300" y="197">— 2 января 2027</text>
   <text class="number accent-fill" x="500" y="90" filter="url(#glow)">21</text>
   <text class="label" x="500" y="148">Longest Streak</text>
   <text class="dates" x="500" y="179">10 декабря 2026</text>
